@@ -1,0 +1,204 @@
+[
+{
+"filter_id":1,
+"products":[{
+             "product_id":13,
+             "product_name":"Washing machine",
+             "imgSrc":"images/pinkwashingmachine2.jpg",
+             "price":20000
+             },
+             {
+             "product_id":14,
+             "product_name":"Kettle",
+             "imgSrc":"images/kettle.webp",
+             "price":2000
+             },
+             {
+             "product_id":15,
+             "product_name":"Iron box",
+             "imgSrc":"images/ironbox1.jpg",
+             "price":1000
+             },
+             {
+             "product_id":16,
+             "product_name":"Heater",
+             "imgSrc":"images/he.webp",
+             "price":3000
+             },
+             {
+             "product_id":17,
+             "product_name":"Toaster",
+             "imgSrc":"images/toaster3.avif",
+             "price":2000
+             },
+             {
+             "product_id":18,
+             "product_name":"Curtain",
+             "imgSrc":"images/curtain.avif",
+             "price":500
+             }]
+ },
+
+ {
+ "filter_id":2,
+ "products":[{
+             "product_id":1,
+             "product_name":"T-Shirt",
+             "imgSrc":"images/mdress1.jpg",
+             "price":299
+             },
+             {
+             "product_id":2,
+             "product_name":"Jeans",
+             "imgSrc":"images/mdress5.webp",
+             "price":3999
+             },
+             {
+             "product_id":3,
+             "product_name":"Shirt",
+             "imgSrc":"images/mdress3.webp",
+             "price":999
+             },
+             {
+             "product_id":4,
+             "product_name":"Casual Set",
+             "imgSrc":"images/mdress4.jpg",
+             "price":3999
+             },
+             {
+             "product_id":5,
+             "product_name":"Half pant",
+             "imgSrc":"images/mdress5.jpg",
+             "price":199
+             },
+             {
+             "product_id":6,
+             "product_name":"Blazer",
+             "imgSrc":"images/mdress6.avif",
+             "price":2999
+             }]
+ },
+ 
+ {
+ "filter_id":3,
+ "products":[{
+            "product_id":7,
+            "product_name":"Hoodie",
+            "imgSrc":"images/wdress1.webp",
+            "price":1000
+            },
+            {
+            "product_id":8,
+            "product_name":"Jump suit",
+            "imgSrc":"images/wdress55.jpg",
+            "price":3999
+            },
+            {
+            "product_id":9,
+            "product_name":"Floral frock",
+            "imgSrc":"images/wdress3.webp",
+            "price":999
+            },
+            {
+            "product_id":10,
+            "product_name":"White frock",
+            "imgSrc":"images/wdress4.avif",
+            "price":1999
+            },
+            {
+            "product_id":11,
+            "product_name":"Mini Blazer",
+            "imgSrc":"images/wdress6.webp",
+            "price":2999
+            },
+            {
+            "product_id":12,
+            "product_name":"Winter set",
+            "imgSrc":"images/w3.avif",
+            "price":4999
+            }]
+            
+ },
+ 
+ {
+ "filter_id":4,
+ "products":[{
+              "product_id":25,
+              "product_name":"Pizza",
+              "imgSrc":"images/food1.jpg",
+              "price":299
+              },
+              {
+              "product_id":26,
+              "product_name":"Lasagna",
+              "imgSrc":"images/fo2.jpg",
+              "price":200
+              },
+              {
+              "product_id":27,
+              "product_name":"Soup",
+              "imgSrc":"images/food3.jpg",
+              "price":100
+              },
+              {
+              "product_id":28,
+              "product_name":"Chicken Briyani",
+              "imgSrc":"images/food5.avif",
+              "price":300
+              },
+              {
+              "product_id":29,
+              "product_name":"Burger + Fries",
+              "imgSrc":"images/burger.jpg",
+              "price":299
+              },
+              {
+              "product_id":30,
+              "product_name":"Dosa",
+              "imgSrc":"images/dosa.jpg",
+              "price":99
+              }]
+ 
+},
+ 
+ {
+ "filter_id":5,
+ "products":[{
+              "product_id":19,
+              "product_name":"It End With Us",
+              "imgSrc":"images/book1.webp",
+              "price":400
+              },
+              {
+              "product_id":20,
+              "product_name":"The Love Hypothesis",
+              "imgSrc":"images/bo4.jpg",
+              "price":500
+              },
+              {
+              "product_id":21,
+              "product_name":"Atomic Habits",
+              "imgSrc":"images/book3.webp",
+              "price":400
+              },
+              {
+              "product_id":22,
+              "product_name":"Ugly Love",
+              "imgSrc":"images/book4.jpg",
+              "price":600
+              },
+              {
+              "product_id":23,
+              "product_name":"Harry Potter",
+              "imgSrc":"images/book5.jpg",
+              "price":1000
+              },
+              {
+              "product_id":24,
+              "product_name":"After you",
+              "imgSrc":"images/book6.webp",
+              "price":599
+              }]
+ }
+ 
+]
